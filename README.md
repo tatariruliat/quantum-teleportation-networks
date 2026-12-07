@@ -42,7 +42,7 @@ The study considers 3 quantum noise models:
 The effects of these noise mechanisms can be visualized through the deformation of the Bloch sphere.
 
 <p align="center">
-  <img src="notebooks/fig_1.png" width="90%" alt="Effects of quantum noise on the Bloch sphere">
+  <img src="notebooks/fig_1.PNG" width="90%" alt="Effects of quantum noise on the Bloch sphere">
 </p>
 
 **FIG. 1.** Effects of depolarizing noise, dephasing and amplitude damping on the Bloch sphere. (extracted from Fig. 2, DOI:https://doi.org/10.1103/fb28-wlv2 )
