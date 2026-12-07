@@ -1,0 +1,7 @@
+qiskit==2.6.3
+numpy==2.5.5
+matplotlib==3.11.2
+pytest==9.2.0
+notebook==7.6.6
+ipykernel==7.4.0
+
